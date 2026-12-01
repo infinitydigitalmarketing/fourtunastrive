@@ -2269,3 +2269,676 @@ h1,h2,h3 {
     scroll-behavior: auto !important;
   }
 }
+
+/* ==========================================
+   FORTUNA STRIVE - MOBILE RESPONSIVE FIX
+   ========================================== */
+
+@media (max-width: 600px) {
+
+  html, body {
+    width: 100%;
+    max-width: 100%;
+    overflow-x: clip;
+  }
+
+  * {
+    max-width: 100%;
+  }
+
+  .section {
+    padding: 75px 22px;
+  }
+
+  /* NAVBAR */
+  .navbar {
+    padding: 0 20px;
+    width: 100%;
+  }
+
+  .logo {
+    gap: 9px;
+  }
+
+  .logo-mark {
+    font-size: 29px;
+  }
+
+  .logo-name {
+    font-size: 9px;
+    letter-spacing: 1.3px;
+  }
+
+  .nav-menu {
+    width: 100%;
+    padding: 30px;
+  }
+
+  .nav-menu > a {
+    font-size: 20px;
+  }
+
+  /* HERO */
+  .hero {
+    width: 100%;
+    min-height: unset;
+    padding: 125px 22px 90px;
+    display: block;
+  }
+
+  .hero-content {
+    width: 100%;
+    max-width: 100%;
+  }
+
+  .eyebrow {
+    font-size: 9px;
+    letter-spacing: 1.5px;
+    margin-bottom: 25px;
+  }
+
+  .hero-title {
+    font-size: clamp(42px, 11.5vw, 58px);
+    letter-spacing: -3px;
+    line-height: 1.08;
+    word-break: normal;
+  }
+
+  .title-line {
+    overflow: hidden;
+    width: 100%;
+  }
+
+  .title-line > span {
+    white-space: nowrap;
+  }
+
+  .hero-bottom {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    width: 100%;
+    gap: 22px;
+    margin-top: 25px;
+  }
+
+  .hero-description {
+    width: 100%;
+    font-size: 12px;
+    line-height: 1.9;
+  }
+
+  .primary-button {
+    width: auto;
+    max-width: 100%;
+    padding: 15px 17px;
+    justify-content: space-between;
+    font-size: 11px;
+  }
+
+  .hero-meta {
+    margin-top: 30px;
+    gap: 10px;
+    font-size: 7px;
+    letter-spacing: 1px;
+    flex-wrap: wrap;
+  }
+
+  /* DASHBOARD */
+  .hero-visual {
+    width: 100%;
+    max-width: 100%;
+    position: relative;
+    top: auto;
+    right: auto;
+    margin: 75px auto 0;
+    transform: none !important;
+  }
+
+  .dashboard {
+    width: 100%;
+    padding: 15px;
+    border-radius: 12px;
+  }
+
+  .dashboard-title strong {
+    font-size: 11px;
+  }
+
+  .dashboard-title small {
+    font-size: 9px;
+  }
+
+  .dash-icon {
+    width: 30px;
+    height: 30px;
+  }
+
+  .live-badge {
+    font-size: 8px;
+    padding: 6px 8px;
+  }
+
+  .dash-stats {
+    gap: 8px;
+    margin-top: 18px;
+  }
+
+  .dash-stat {
+    padding: 12px;
+  }
+
+  .dash-stat strong {
+    font-size: 23px;
+  }
+
+  .dash-stat small {
+    font-size: 9px;
+  }
+
+  .positive {
+    font-size: 9px;
+  }
+
+  .chart-area {
+    margin-top: 20px;
+  }
+
+  .chart {
+    height: 110px;
+  }
+
+  .chart-days {
+    font-size: 7px;
+  }
+
+  .dash-footer {
+    margin-top: 30px;
+    padding-top: 12px;
+    gap: 8px;
+  }
+
+  .dash-footer p {
+    font-size: 8px;
+  }
+
+  .float-top {
+    top: -25px;
+    right: 0;
+  }
+
+  .float-bottom {
+    left: 0;
+    bottom: -25px;
+  }
+
+  .floating-card {
+    padding: 9px 11px;
+    gap: 8px;
+  }
+
+  .floating-card small {
+    font-size: 8px;
+  }
+
+  .floating-card strong {
+    font-size: 10px;
+  }
+
+  .floating-icon {
+    width: 28px;
+    height: 28px;
+  }
+
+  .hero-orbit-text {
+    bottom: -55px;
+    font-size: 7px;
+    letter-spacing: 2px;
+  }
+
+  .scroll-indicator {
+    left: 22px;
+    bottom: 30px;
+    font-size: 8px;
+  }
+
+  /* SECTION HEADINGS */
+  .section-label {
+    font-size: 8px;
+    letter-spacing: 1px;
+    gap: 12px;
+  }
+
+  .section-label span:last-child {
+    text-align: right;
+  }
+
+  .problem-heading h2,
+  .system-intro h2,
+  .who-heading h2,
+  .results-heading h2 {
+    font-size: 40px;
+    letter-spacing: -2.5px;
+    line-height: 1.12;
+  }
+
+  .problem-heading,
+  .system-intro,
+  .who-heading,
+  .results-heading {
+    margin: 45px 0 35px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 18px;
+  }
+
+  .heading-side p {
+    font-size: 11px;
+  }
+
+  /* PROBLEM CARDS */
+  .problem-cards {
+    grid-template-columns: 1fr;
+    gap: 13px;
+  }
+
+  .problem-card {
+    width: 100%;
+    min-height: unset;
+    padding: 23px;
+  }
+
+  .problem-icon {
+    margin: 28px 0 20px;
+  }
+
+  .problem-card h3 {
+    font-size: 19px;
+  }
+
+  .problem-card p {
+    font-size: 12px;
+  }
+
+  .card-bottom {
+    margin-top: 22px;
+  }
+
+  .problem-statement {
+    margin-top: 45px;
+    gap: 14px;
+    align-items: center;
+  }
+
+  .problem-statement p {
+    font-size: 17px;
+    letter-spacing: -.5px;
+  }
+
+  .statement-tag {
+    display: none;
+  }
+
+  /* SERVICES */
+  .system-intro > p {
+    font-size: 11px;
+  }
+
+  .service-card {
+    display: grid;
+    grid-template-columns: 32px minmax(0, 1fr) 22px;
+    gap: 12px;
+    width: 100%;
+    min-height: 130px;
+    padding: 22px 0;
+  }
+
+  .service-number {
+    font-size: 10px;
+  }
+
+  .service-main {
+    min-width: 0;
+  }
+
+  .service-main h3 {
+    font-size: 17px;
+    line-height: 1.4;
+    letter-spacing: -.6px;
+  }
+
+  .service-main p {
+    font-size: 10px;
+    line-height: 1.8;
+  }
+
+  .service-visual {
+    display: none;
+  }
+
+  .service-arrow {
+    font-size: 17px;
+  }
+
+  .system-bottom {
+    gap: 8px;
+    font-size: 7px;
+    letter-spacing: .8px;
+    margin-top: 25px;
+  }
+
+  .system-bottom-line {
+    width: 18px;
+  }
+
+  /* AUDIENCE */
+  .who-heading > p {
+    font-size: 12px;
+    line-height: 1.8;
+  }
+
+  .audience-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 13px;
+  }
+
+  .audience-card:first-child {
+    grid-column: auto;
+  }
+
+  .audience-card {
+    width: 100%;
+    min-height: 400px;
+    padding: 23px;
+  }
+
+  .audience-card h3 {
+    font-size: 25px;
+    margin-top: 30px;
+  }
+
+  .audience-card li {
+    font-size: 10px;
+    line-height: 1.8;
+  }
+
+  .audience-graphic {
+    transform: scale(.85);
+    transform-origin: bottom right;
+    right: 20px;
+    bottom: 50px;
+  }
+
+  .audience-cta {
+    left: 23px;
+    right: 23px;
+    bottom: 20px;
+    font-size: 7px;
+    letter-spacing: 1.2px;
+  }
+
+  /* RESULTS */
+  .results-heading p {
+    font-size: 11px;
+  }
+
+  .result-cases {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+
+  .result-case {
+    width: 100%;
+  }
+
+  .case-top {
+    padding: 18px;
+    font-size: 8px;
+    gap: 10px;
+  }
+
+  .case-visual {
+    height: 220px;
+  }
+
+  .case-number span {
+    font-size: 65px;
+  }
+
+  .case-number small {
+    font-size: 8px;
+    letter-spacing: 2px;
+  }
+
+  .inbound-big {
+    font-size: 80px;
+  }
+
+  .case-content {
+    padding: 22px;
+  }
+
+  .case-content h3 {
+    font-size: 23px;
+    letter-spacing: -1px;
+  }
+
+  .case-content p {
+    font-size: 11px;
+    line-height: 1.9;
+  }
+
+  .case-bottom {
+    font-size: 8px;
+    letter-spacing: 1px;
+  }
+
+  .results-note {
+    font-size: 9px;
+    line-height: 1.8;
+    align-items: flex-start;
+  }
+
+  /* ABOUT */
+  .about-layout {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+    margin-top: 45px;
+  }
+
+  .about-left,
+  .about-right {
+    width: 100%;
+  }
+
+  .about-image-placeholder {
+    height: 300px;
+  }
+
+  .about-initials {
+    font-size: 75px;
+  }
+
+  .about-circle-1 {
+    width: 240px;
+    height: 240px;
+  }
+
+  .about-circle-2 {
+    width: 180px;
+    height: 180px;
+  }
+
+  .about-caption {
+    left: 20px;
+    bottom: 20px;
+    font-size: 8px;
+  }
+
+  .about-experience {
+    padding: 18px 0;
+  }
+
+  .experience-number {
+    font-size: 53px;
+  }
+
+  .about-right h2 {
+    font-size: 43px;
+    letter-spacing: -2.5px;
+  }
+
+  .about-text {
+    margin-top: 25px;
+  }
+
+  .about-text p {
+    font-size: 11px;
+    line-height: 1.9;
+    margin-bottom: 15px;
+  }
+
+  .about-quote {
+    margin: 30px 0;
+  }
+
+  .about-quote p {
+    font-size: 19px;
+  }
+
+  /* CTA */
+  .contact {
+    min-height: unset;
+    padding: 100px 22px;
+  }
+
+  .contact-content {
+    width: 100%;
+  }
+
+  .contact h2 {
+    font-size: clamp(37px, 10vw, 47px);
+    line-height: 1.16;
+    letter-spacing: -2.5px;
+    margin-top: 25px;
+  }
+
+  .contact-content > p {
+    font-size: 11px;
+    line-height: 1.9;
+    margin: 23px auto;
+  }
+
+  .contact-button {
+    margin: 0 auto;
+  }
+
+  .contact-bottom {
+    margin-top: 35px;
+    gap: 12px;
+    font-size: 7px;
+    letter-spacing: 1px;
+  }
+
+  /* FOOTER */
+  .footer {
+    padding: 32px 22px 20px;
+  }
+
+  .footer-top {
+    padding-bottom: 30px;
+    gap: 20px;
+  }
+
+  .footer-top > p {
+    display: none;
+  }
+
+  .footer-cta {
+    font-size: 9px;
+  }
+
+  .footer-bottom {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    justify-content: space-between;
+    font-size: 7px;
+    letter-spacing: 1px;
+    line-height: 1.7;
+  }
+
+  /* REMOVE DESKTOP EFFECTS ON TOUCH */
+  .cursor-glow {
+    display: none;
+  }
+
+  .hero-visual,
+  .problem-card,
+  .audience-card {
+    transform: none !important;
+  }
+
+}
+
+
+/* EXTRA SMALL PHONES */
+@media (max-width: 380px) {
+
+  .section {
+    padding-left: 17px;
+    padding-right: 17px;
+  }
+
+  .hero {
+    padding-left: 17px;
+    padding-right: 17px;
+  }
+
+  .hero-title {
+    font-size: 42px;
+    letter-spacing: -2.5px;
+  }
+
+  .problem-heading h2,
+  .system-intro h2,
+  .who-heading h2,
+  .results-heading h2 {
+    font-size: 35px;
+  }
+
+  .contact h2 {
+    font-size: 36px;
+  }
+
+  .dashboard {
+    padding: 12px;
+  }
+
+  .floating-card {
+    padding: 8px;
+  }
+
+  .floating-card strong {
+    font-size: 9px;
+  }
+
+  .service-card {
+    grid-template-columns: 27px minmax(0, 1fr) 18px;
+    gap: 9px;
+  }
+
+  .service-main h3 {
+    font-size: 16px;
+  }
+
+  .footer {
+    padding-left: 17px;
+    padding-right: 17px;
+  }
+
+}
