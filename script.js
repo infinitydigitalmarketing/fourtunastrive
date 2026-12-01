@@ -1,303 +1,336 @@
 
-/* ===================================
-   FORTUNA STRIVE — INTERACTIONS
-=================================== */
+/* =========================================
+   FORTUNA STRIVE - INTERACTIVE EXPERIENCE
+========================================= */
 
-document.body.classList.add("loading");
+document.addEventListener("DOMContentLoaded", () => {
 
-// PRELOADER
-window.addEventListener("load", () => {
+  const loader = document.getElementById("loader");
+  const hero = document.querySelector(".hero");
+  const navbar = document.getElementById("navbar");
+  const menuToggle = document.getElementById("menuToggle");
+  const navMenu = document.getElementById("navMenu");
+  const cursorGlow = document.getElementById("cursorGlow");
+  const heroVisual = document.getElementById("heroVisual");
+
+  // INTRO LOADER
+  document.body.classList.add("loading");
+
   setTimeout(() => {
-    const loader = document.getElementById("loader");
     loader.classList.add("hide");
-    document.body.classList.remove("loading");
 
     setTimeout(() => {
+      loader.style.display = "none";
+      document.body.classList.remove("loading");
+      hero.classList.add("loaded");
+
       document.querySelectorAll(".hero .reveal").forEach(el => {
         el.classList.add("visible");
       });
-    }, 250);
-  }, 1300);
-});
 
-// NAVBAR SCROLL EFFECT
-const navbar = document.getElementById("navbar");
+    }, 850);
 
-window.addEventListener("scroll", () => {
-  if (window.scrollY > 40) {
-    navbar.classList.add("scrolled");
-  } else {
-    navbar.classList.remove("scrolled");
+  }, 1500);
+
+
+  // NAVBAR SCROLL EFFECT
+  function updateNavbar() {
+    if (window.scrollY > 50) {
+      navbar.classList.add("scrolled");
+    } else {
+      navbar.classList.remove("scrolled");
+    }
   }
-});
 
-// MOBILE MENU
-const menuToggle = document.getElementById("menuToggle");
-const navMenu = document.getElementById("navMenu");
+  updateNavbar();
+  window.addEventListener("scroll", updateNavbar);
 
-menuToggle.addEventListener("click", () => {
-  menuToggle.classList.toggle("active");
-  navMenu.classList.toggle("active");
-});
 
-navMenu.querySelectorAll("a").forEach(link => {
-  link.addEventListener("click", () => {
-    menuToggle.classList.remove("active");
-    navMenu.classList.remove("active");
-  });
-});
-
-// SCROLL REVEAL
-const revealElements = document.querySelectorAll(".reveal");
-
-const revealObserver = new IntersectionObserver((entries) => {
-  entries.forEach(entry => {
-    if (entry.isIntersecting) {
-      entry.target.classList.add("visible");
-      revealObserver.unobserve(entry.target);
-    }
-  });
-}, {
-  threshold: 0.12,
-  rootMargin: "0px 0px -40px 0px"
-});
-
-revealElements.forEach(element => {
-  revealObserver.observe(element);
-});
-
-// COUNTERS
-const counters = document.querySelectorAll(".counter");
-let counterStarted = false;
-
-const counterObserver = new IntersectionObserver(entries => {
-  entries.forEach(entry => {
-    if (entry.isIntersecting && !counterStarted) {
-      counterStarted = true;
-
-      counters.forEach(counter => {
-        const target = Number(counter.dataset.target);
-        const duration = 1800;
-        const startTime = performance.now();
-
-        function animateCount(currentTime) {
-          const progress = Math.min((currentTime - startTime) / duration, 1);
-          const eased = 1 - Math.pow(1 - progress, 4);
-          counter.textContent = Math.floor(target * eased);
-
-          if (progress < 1) {
-            requestAnimationFrame(animateCount);
-          } else {
-            counter.textContent = target;
-          }
-        }
-
-        requestAnimationFrame(animateCount);
-      });
-
-      counterObserver.disconnect();
-    }
-  });
-}, { threshold: .3 });
-
-const stats = document.querySelector(".stats-section");
-if (stats) counterObserver.observe(stats);
-
-// CURSOR GLOW
-const cursorGlow = document.getElementById("cursorGlow");
-
-if (window.matchMedia("(pointer: fine)").matches) {
-  window.addEventListener("mousemove", e => {
-    cursorGlow.style.left = e.clientX + "px";
-    cursorGlow.style.top = e.clientY + "px";
-  });
-} else {
-  cursorGlow.style.display = "none";
-}
-
-// CARD SPOTLIGHT
-document.querySelectorAll(".service-card").forEach(card => {
-  card.addEventListener("mousemove", e => {
-    const rect = card.getBoundingClientRect();
-    const x = e.clientX - rect.left;
-    const y = e.clientY - rect.top;
-
-    card.style.setProperty("--mx", x + "px");
-    card.style.setProperty("--my", y + "px");
-
-    const rotateY = ((x / rect.width) - .5) * 5;
-    const rotateX = ((y / rect.height) - .5) * -5;
-
-    card.style.transform =
-      `perspective(900px) rotateX(${rotateX}deg) rotateY(${rotateY}deg)`;
+  // MOBILE MENU
+  menuToggle.addEventListener("click", () => {
+    menuToggle.classList.toggle("active");
+    navMenu.classList.toggle("open");
   });
 
-  card.addEventListener("mouseleave", () => {
-    card.style.transform =
-      "perspective(900px) rotateX(0deg) rotateY(0deg)";
-  });
-});
-
-// HERO MOUSE PARALLAX
-const hero = document.querySelector(".hero");
-const heroVisual = document.querySelector(".hero-visual");
-
-if (window.matchMedia("(pointer: fine)").matches) {
-  hero.addEventListener("mousemove", e => {
-    const rect = hero.getBoundingClientRect();
-
-    const x = (e.clientX - rect.width / 2) / rect.width;
-    const y = (e.clientY - rect.height / 2) / rect.height;
-
-    if (heroVisual) {
-      heroVisual.style.transform =
-        `translateY(-48%) rotateY(${x * 8}deg) rotateX(${-y * 8}deg)`;
-    }
+  navMenu.querySelectorAll("a").forEach(link => {
+    link.addEventListener("click", () => {
+      menuToggle.classList.remove("active");
+      navMenu.classList.remove("open");
+    });
   });
 
-  hero.addEventListener("mouseleave", () => {
-    heroVisual.style.transform = "translateY(-48%)";
+
+  // SCROLL REVEAL
+  const revealElements = document.querySelectorAll(".reveal");
+
+  const revealObserver = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add("visible");
+        revealObserver.unobserve(entry.target);
+      }
+    });
+  }, {
+    threshold: 0.12,
+    rootMargin: "0px 0px -50px 0px"
   });
-}
 
-// PARTICLES
-const canvas = document.getElementById("particles");
-const ctx = canvas.getContext("2d");
+  revealElements.forEach(el => revealObserver.observe(el));
 
-let particles = [];
-let canvasWidth = 0;
-let canvasHeight = 0;
 
-function resizeCanvas() {
-  canvasWidth = canvas.width = canvas.offsetWidth;
-  canvasHeight = canvas.height = canvas.offsetHeight;
+  // STAGGERED CARD ANIMATION
+  const cardGroups = [
+    ".problem-cards",
+    ".services-list",
+    ".audience-grid",
+    ".result-cases"
+  ];
 
-  const amount = Math.min(90, Math.floor(canvasWidth / 15));
+  cardGroups.forEach(selector => {
+    const group = document.querySelector(selector);
+    if (!group) return;
 
-  particles = [];
+    const cards = group.querySelectorAll(
+      ".problem-card, .service-card, .audience-card, .result-case"
+    );
 
-  for (let i = 0; i < amount; i++) {
-    particles.push({
-      x: Math.random() * canvasWidth,
-      y: Math.random() * canvasHeight,
-      size: Math.random() * 1.5 + .4,
-      speedX: (Math.random() - .5) * .25,
-      speedY: (Math.random() - .5) * .25,
-      opacity: Math.random() * .5 + .1
+    cards.forEach((card, index) => {
+      card.style.transitionDelay = `${Math.min(index * 100, 500)}ms`;
+    });
+  });
+
+
+  // CURSOR GLOW
+  if (window.innerWidth > 768) {
+    window.addEventListener("mousemove", (event) => {
+      cursorGlow.style.left = event.clientX + "px";
+      cursorGlow.style.top = event.clientY + "px";
     });
   }
-}
 
-resizeCanvas();
-window.addEventListener("resize", resizeCanvas);
 
-function drawParticles() {
-  ctx.clearRect(0, 0, canvasWidth, canvasHeight);
+  // HERO 3D MOUSE MOVEMENT
+  if (window.innerWidth > 900 && heroVisual) {
+    hero.addEventListener("mousemove", (event) => {
+      const rect = hero.getBoundingClientRect();
 
-  particles.forEach(p => {
-    p.x += p.speedX;
-    p.y += p.speedY;
+      const x = (event.clientX - rect.left) / rect.width - 0.5;
+      const y = (event.clientY - rect.top) / rect.height - 0.5;
 
-    if (p.x < 0) p.x = canvasWidth;
-    if (p.x > canvasWidth) p.x = 0;
-    if (p.y < 0) p.y = canvasHeight;
-    if (p.y > canvasHeight) p.y = 0;
+      heroVisual.style.transform =
+        `perspective(1000px) rotateY(${x * 8}deg) rotateX(${-y * 8}deg)`;
+    });
 
-    ctx.beginPath();
-    ctx.arc(p.x, p.y, p.size, 0, Math.PI * 2);
-    ctx.fillStyle = `rgba(185,165,255,${p.opacity})`;
-    ctx.fill();
-  });
+    hero.addEventListener("mouseleave", () => {
+      heroVisual.style.transform =
+        "perspective(1000px) rotateY(0deg) rotateX(0deg)";
+    });
+  }
 
-  // Connect nearby particles
-  for (let i = 0; i < particles.length; i++) {
-    for (let j = i + 1; j < particles.length; j++) {
-      const dx = particles[i].x - particles[j].x;
-      const dy = particles[i].y - particles[j].y;
-      const distance = Math.sqrt(dx * dx + dy * dy);
 
-      if (distance < 110) {
-        ctx.beginPath();
-        ctx.moveTo(particles[i].x, particles[i].y);
-        ctx.lineTo(particles[j].x, particles[j].y);
+  // CARD TILT EFFECT
+  if (window.innerWidth > 900) {
+    document.querySelectorAll(".problem-card, .audience-card").forEach(card => {
 
-        ctx.strokeStyle =
-          `rgba(150,130,255,${.07 * (1 - distance / 110)})`;
+      card.addEventListener("mousemove", (event) => {
+        const rect = card.getBoundingClientRect();
 
-        ctx.lineWidth = .5;
-        ctx.stroke();
+        const x = event.clientX - rect.left;
+        const y = event.clientY - rect.top;
+
+        const centerX = rect.width / 2;
+        const centerY = rect.height / 2;
+
+        const rotateX = (centerY - y) / 25;
+        const rotateY = (x - centerX) / 25;
+
+        card.style.transform =
+          `perspective(800px) rotateX(${rotateX}deg) rotateY(${rotateY}deg) translateY(-5px)`;
+      });
+
+      card.addEventListener("mouseleave", () => {
+        card.style.transform = "";
+      });
+
+    });
+  }
+
+
+  // COUNTER ANIMATION
+  const counters = document.querySelectorAll("[data-count]");
+
+  const counterObserver = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (!entry.isIntersecting) return;
+
+      const counter = entry.target;
+      const target = Number(counter.dataset.count);
+      const duration = 1800;
+      const startTime = performance.now();
+
+      function updateCounter(currentTime) {
+        const elapsed = currentTime - startTime;
+        const progress = Math.min(elapsed / duration, 1);
+
+        // Smooth ease out
+        const ease = 1 - Math.pow(1 - progress, 4);
+
+        counter.textContent = Math.floor(target * ease);
+
+        if (progress < 1) {
+          requestAnimationFrame(updateCounter);
+        } else {
+          counter.textContent = target;
+        }
       }
-    }
+
+      requestAnimationFrame(updateCounter);
+      counterObserver.unobserve(counter);
+    });
+  }, {
+    threshold: 0.5
+  });
+
+  counters.forEach(counter => counterObserver.observe(counter));
+
+
+  // SECTION PARALLAX
+  const parallaxElements = document.querySelectorAll(
+    ".hero-orb, .system-glow, .contact-glow"
+  );
+
+  window.addEventListener("scroll", () => {
+    const scrollY = window.scrollY;
+
+    parallaxElements.forEach((element, index) => {
+      const speed = (index + 1) * 0.035;
+      element.style.transform = `translateY(${scrollY * speed}px)`;
+    });
+  }, { passive: true });
+
+
+  // BUTTON MAGNETIC EFFECT
+  if (window.innerWidth > 900) {
+    document.querySelectorAll(".magnetic").forEach(button => {
+      button.addEventListener("mousemove", (event) => {
+        const rect = button.getBoundingClientRect();
+        const x = event.clientX - rect.left - rect.width / 2;
+        const y = event.clientY - rect.top - rect.height / 2;
+
+        button.style.transform =
+          `translate(${x * 0.08}px, ${y * 0.08}px)`;
+      });
+
+      button.addEventListener("mouseleave", () => {
+        button.style.transform = "";
+      });
+    });
   }
 
-  requestAnimationFrame(drawParticles);
-}
 
-drawParticles();
+  // ACTIVE NAV LINK
+  const sections = document.querySelectorAll("main section[id]");
+  const navLinks = document.querySelectorAll(".nav-menu a[href^='#']");
 
-// SECTION PARALLAX
-window.addEventListener("scroll", () => {
-  const scrollY = window.scrollY;
+  const sectionObserver = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (!entry.isIntersecting) return;
 
-  document.querySelectorAll(".hero-orb").forEach((orb, index) => {
-    orb.style.transform =
-      `translateY(${scrollY * (index ? .04 : -.03)}px)`;
+      navLinks.forEach(link => {
+        link.classList.remove("active-link");
+
+        if (link.getAttribute("href") === "#" + entry.target.id) {
+          link.classList.add("active-link");
+        }
+      });
+    });
+  }, {
+    threshold: 0.25
   });
 
-  const aboutArt = document.querySelector(".about-art");
-  if (aboutArt) {
-    const rect = aboutArt.getBoundingClientRect();
+  sections.forEach(section => sectionObserver.observe(section));
 
-    if (rect.top < window.innerHeight && rect.bottom > 0) {
-      const movement = (window.innerHeight - rect.top) * .04;
-      aboutArt.style.backgroundPosition = `center ${movement}px`;
-    }
-  }
-}, { passive: true });
 
-// PROCESS HOVER
-document.querySelectorAll(".process-row").forEach(row => {
-  row.addEventListener("mouseenter", () => {
-    row.style.borderBottomColor = "rgba(167,139,250,.35)";
-  });
+  // SCROLL PROGRESS LINE
+  const progressLine = document.createElement("div");
 
-  row.addEventListener("mouseleave", () => {
-    row.style.borderBottomColor = "";
-  });
-});
+  progressLine.style.cssText = `
+    position:fixed;
+    top:0;
+    left:0;
+    height:2px;
+    width:0%;
+    background:linear-gradient(90deg,#3164e8,#82a6ff);
+    z-index:10001;
+    box-shadow:0 0 12px #5688ff;
+    transition:width .08s linear;
+  `;
 
-// BUTTON MAGNETIC FEEL
-document.querySelectorAll(".primary-button, .cta-button").forEach(button => {
-  if (!window.matchMedia("(pointer: fine)").matches) return;
+  document.body.appendChild(progressLine);
 
-  button.addEventListener("mousemove", e => {
-    const rect = button.getBoundingClientRect();
-    const x = e.clientX - rect.left - rect.width / 2;
-    const y = e.clientY - rect.top - rect.height / 2;
+  window.addEventListener("scroll", () => {
+    const scrollable =
+      document.documentElement.scrollHeight - window.innerHeight;
 
-    button.style.transform =
-      `translate(${x * .08}px,${y * .08}px)`;
-  });
+    const percentage = scrollable > 0
+      ? (window.scrollY / scrollable) * 100
+      : 0;
 
-  button.addEventListener("mouseleave", () => {
-    button.style.transform = "";
-  });
-});
+    progressLine.style.width = percentage + "%";
+  }, { passive: true });
 
-// SMOOTH ANCHOR SCROLL
-document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-  anchor.addEventListener("click", e => {
-    const target = document.querySelector(anchor.getAttribute("href"));
 
-    if (target) {
-      e.preventDefault();
+  // SMOOTH ANCHOR SCROLL
+  document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+    anchor.addEventListener("click", function(event) {
+      const target = document.querySelector(this.getAttribute("href"));
+
+      if (!target) return;
+
+      event.preventDefault();
 
       target.scrollIntoView({
         behavior: "smooth",
         block: "start"
       });
-    }
+    });
   });
-});
 
-console.log("FORTUNA STRIVE — EXPERIENCE LOADED ✦");
+
+  // SERVICE ROW HOVER LIGHT
+  document.querySelectorAll(".service-card").forEach(card => {
+    card.addEventListener("mousemove", (event) => {
+      const rect = card.getBoundingClientRect();
+
+      card.style.setProperty("--mouse-x", `${event.clientX - rect.left}px`);
+      card.style.setProperty("--mouse-y", `${event.clientY - rect.top}px`);
+    });
+  });
+
+
+  // FOOTER BACK TO TOP
+  const backToTop = document.querySelector(".footer-bottom a");
+
+  if (backToTop) {
+    backToTop.addEventListener("click", (event) => {
+      event.preventDefault();
+
+      window.scrollTo({
+        top: 0,
+        behavior: "smooth"
+      });
+    });
+  }
+
+
+  // YEAR AUTOMATICALLY
+  const copyright = document.querySelector(".footer-bottom span");
+
+  if (copyright) {
+    copyright.textContent = `© ${new Date().getFullYear()} FORTUNA STRIVE`;
+  }
+
+
+  console.log("Fortuna Strive website loaded successfully ✦");
+
+});
