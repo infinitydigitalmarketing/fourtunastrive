@@ -4,743 +4,419 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-  <title>Fourtuna Strive | Growth & Lead Generation</title>
-
-  <meta name="description" content="Fourtuna Strive builds premium lead generation and marketing systems for local businesses.">
-
+  <title>Fortuna Strive | Digital Experiences</title>
+  <meta name="description" content="Fortuna Strive creates powerful digital experiences, branding, web design and digital growth strategies.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
-
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
 
   <div class="loader" id="loader">
-    <div class="loader-logo">FS<span>.</span></div>
-    <div class="loader-line"><span></span></div>
-    <p>BUILDING GROWTH SYSTEMS</p>
+    <div class="loader-logo">F<span>.</span>S</div>
+    <div class="loader-line"><div class="loader-progress"></div></div>
+    <p>BUILDING SOMETHING EXTRAORDINARY</p>
   </div>
 
   <div class="cursor-glow" id="cursorGlow"></div>
 
-  <!-- NAVIGATION -->
-
-  <header class="navbar" id="navbar">
-
+  <nav class="navbar" id="navbar">
     <a href="#home" class="logo">
-      <span class="logo-icon">FS</span>
-      <span class="logo-text">FOURTUNA STRIVE</span>
+      <span class="logo-symbol">F</span>
+      <span class="logo-text">FORTUNA <span>STRIVE</span></span>
     </a>
 
-    <nav class="nav-menu" id="navMenu">
-      <a href="#system">The system</a>
-      <a href="#who">Who it's for</a>
-      <a href="#results">Results</a>
+    <div class="nav-menu" id="navMenu">
+      <a href="#home">Home</a>
+      <a href="#services">Services</a>
       <a href="#about">About</a>
+      <a href="#work">Work</a>
+      <a href="#contact" class="nav-contact">Let's Talk <span>↗</span></a>
+    </div>
 
-      <a href="#contact" class="nav-button">
-        Book a call <span>↗</span>
-      </a>
-    </nav>
-
-    <button class="menu-toggle" id="menuToggle" aria-label="Open menu">
-      <span></span>
-      <span></span>
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">
+      <span></span><span></span>
     </button>
+  </nav>
 
-  </header>
+  <main>
 
-  <!-- HERO -->
-
-  <section class="hero" id="home">
-
-    <div class="hero-background">
+    <!-- HERO -->
+    <section class="hero" id="home">
       <div class="hero-grid"></div>
-      <div class="hero-light light-1"></div>
-      <div class="hero-light light-2"></div>
-    </div>
+      <div class="hero-orb orb-one"></div>
+      <div class="hero-orb orb-two"></div>
+      <canvas id="particles"></canvas>
 
-    <div class="hero-left">
+      <div class="hero-content">
+        <div class="eyebrow reveal">
+          <span class="status-dot"></span>
+          INDEPENDENT DIGITAL CREATIVE STUDIO
+        </div>
 
-      <div class="eyebrow reveal">
-        <span class="green-dot"></span>
-        LEAD GENERATION & GROWTH SYSTEMS
+        <h1>
+          We build brands<br>
+          that <span class="gradient-text">move</span><br>
+          the world.
+        </h1>
+
+        <p class="hero-description reveal">
+          Turning ambitious ideas into extraordinary digital experiences.
+          Design, strategy and technology — built for what's next.
+        </p>
+
+        <div class="hero-actions reveal">
+          <a href="#contact" class="primary-button">
+            Start a project <span>↗</span>
+          </a>
+          <a href="#services" class="text-button">
+            Explore our expertise <span>↓</span>
+          </a>
+        </div>
+
+        <div class="hero-bottom reveal">
+          <div class="hero-scroll">
+            <div class="scroll-line"></div>
+            <span>SCROLL TO EXPLORE</span>
+          </div>
+          <span class="hero-location">CREATIVE THINKING · GLOBAL IMPACT</span>
+        </div>
       </div>
 
-      <h1 class="hero-title">
-        Predictable leads
-        <span class="hero-title-second">
-          for your <em>local business.</em>
-        </span>
-      </h1>
+      <div class="hero-visual">
+        <div class="visual-ring ring-1"></div>
+        <div class="visual-ring ring-2"></div>
+        <div class="visual-ring ring-3"></div>
 
-      <div class="hero-description reveal">
-        A done-for-you Facebook & Instagram ads system.
-        Built, launched and ready to generate enquiries
-        in just <strong>7 days.</strong>
-      </div>
+        <div class="floating-card card-main">
+          <div class="card-top">
+            <div class="mini-logo">F<span>.</span></div>
+            <span class="card-label">DIGITAL EXPERIENCE</span>
+            <span class="card-dot">●</span>
+          </div>
 
-      <div class="hero-buttons reveal">
+          <div class="card-graphic">
+            <div class="graphic-circle circle-a"></div>
+            <div class="graphic-circle circle-b"></div>
+            <div class="graphic-circle circle-c"></div>
+            <div class="graphic-center">F</div>
+            <div class="graphic-star">✳</div>
+          </div>
 
-        <a href="#contact" class="primary-button">
-          Book your free strategy call
-          <span class="button-arrow">↗</span>
-        </a>
-
-        <a href="#system" class="secondary-button">
-          Explore the system
-          <span>↓</span>
-        </a>
-
-      </div>
-
-      <div class="hero-note reveal">
-        <span class="check-circle">✓</span>
-        15 minutes. No pitch. Just clarity.
-      </div>
-
-      <div class="hero-bottom-label">
-        <span>FOURTUNA STRIVE · GROWTH PARTNER</span>
-        <span>01 / 09</span>
-      </div>
-
-    </div>
-
-    <!-- DASHBOARD -->
-
-    <div class="hero-right reveal">
-
-      <div class="dashboard">
-
-        <div class="dashboard-header">
-
-          <div class="dashboard-brand">
-            <div class="dashboard-brand-icon">FS</div>
+          <div class="card-bottom">
             <div>
-              <small>FOURTUNA STRIVE</small>
-              <h3>Campaign overview</h3>
+              <span class="card-small">CREATIVE DIRECTION</span>
+              <h3>Future<br>is designed.</h3>
             </div>
+            <span class="card-arrow">↗</span>
           </div>
-
-          <div class="dashboard-status">
-            <span class="green-dot"></span>
-            LIVE
-          </div>
-
         </div>
 
-        <div class="dashboard-divider"></div>
-
-        <div class="dashboard-stats">
-
-          <div class="stat-box">
-            <span>Campaign reach</span>
-            <strong class="counter" data-target="24860">0</strong>
-            <small>People reached</small>
+        <div class="floating-card card-small-one">
+          <span class="tiny-label">BRAND GROWTH</span>
+          <div class="growth-value">+248%</div>
+          <div class="growth-bars">
+            <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
           </div>
-
-          <div class="stat-box">
-            <span>New enquiries</span>
-            <strong class="counter" data-target="186">0</strong>
-            <small>Potential customers</small>
-          </div>
-
         </div>
 
-        <div class="chart-container">
-
-          <div class="chart-top">
-            <span>Lead activity</span>
-            <span class="chart-badge">30 DAYS</span>
+        <div class="floating-card card-small-two">
+          <div class="orbit-icon">✦</div>
+          <div>
+            <span class="tiny-label">CREATIVE STUDIO</span>
+            <strong>Ideas into impact.</strong>
           </div>
-
-          <div class="chart">
-
-            <div class="chart-lines">
-              <i></i><i></i><i></i><i></i>
-            </div>
-
-            <svg viewBox="0 0 500 170" preserveAspectRatio="none">
-
-              <defs>
-                <linearGradient id="chartGradient" x1="0" x2="0" y1="0" y2="1">
-                  <stop offset="0%" stop-color="#a8c99d" stop-opacity=".32"/>
-                  <stop offset="100%" stop-color="#a8c99d" stop-opacity="0"/>
-                </linearGradient>
-              </defs>
-
-              <path
-                d="M0 150 C25 145 40 120 65 130 S100 110 125 115 S160 80 185 98 S220 65 245 85 S280 60 305 68 S340 30 365 50 S400 32 425 35 S465 15 500 10 L500 170 L0 170 Z"
-                fill="url(#chartGradient)"/>
-
-              <path
-                d="M0 150 C25 145 40 120 65 130 S100 110 125 115 S160 80 185 98 S220 65 245 85 S280 60 305 68 S340 30 365 50 S400 32 425 35 S465 15 500 10"
-                fill="none"
-                stroke="#a8c99d"
-                stroke-width="3"
-                stroke-linecap="round"/>
-
-            </svg>
-
-          </div>
-
-          <div class="chart-labels">
-            <span>01</span>
-            <span>07</span>
-            <span>14</span>
-            <span>21</span>
-            <span>30</span>
-          </div>
-
         </div>
 
-        <div class="dashboard-footer">
-          <div class="dashboard-footer-icon">✓</div>
-          <span>Growth system actively running</span>
-          <span class="footer-pulse"></span>
-        </div>
-
+        <div class="visual-caption">STRATEGY / DESIGN / GROWTH</div>
       </div>
+    </section>
 
-      <div class="floating-card floating-top">
-        <div class="floating-icon">↗</div>
-        <div>
-          <small>CAMPAIGN STATUS</small>
-          <strong>Live & optimised</strong>
+    <!-- MARQUEE -->
+    <section class="marquee-section">
+      <div class="marquee-track">
+        <div class="marquee-content">
+          <span>DESIGN</span><i>✳</i><span>STRATEGY</span><i>✳</i>
+          <span>INNOVATION</span><i>✳</i><span>GROWTH</span><i>✳</i>
+          <span>DESIGN</span><i>✳</i><span>STRATEGY</span><i>✳</i>
+          <span>INNOVATION</span><i>✳</i><span>GROWTH</span><i>✳</i>
         </div>
       </div>
+    </section>
 
-      <div class="floating-card floating-bottom">
-        <div class="floating-avatars">
-          <span>FS</span><span>+</span>
-        </div>
-        <div>
-          <strong>Built for your business</strong>
-          <small>Not another generic template</small>
-        </div>
+    <!-- INTRO -->
+    <section class="intro-section section-padding">
+      <div class="section-label reveal">
+        <span>01 / OUR PHILOSOPHY</span>
+        <span class="label-line"></span>
       </div>
 
-    </div>
-
-    <div class="hero-scroll">
-      <span>SCROLL TO EXPLORE</span>
-      <div class="scroll-line"></div>
-    </div>
-
-  </section>
-
-  <!-- PROBLEM -->
-
-  <section class="problem section" id="problem">
-
-    <div class="section-heading reveal">
-
-      <span class="section-label">THE REAL PROBLEM</span>
-
-      <h2>
-        Why most local businesses
-        <span class="muted">never make ads work.</span>
-      </h2>
-
-      <p>
-        Running ads is just attention. Without a system to manage,
-        follow up and convert leads, that attention turns into wasted budget.
-      </p>
-
-    </div>
-
-    <div class="problem-grid">
-
-      <article class="problem-card reveal">
-        <span class="card-number">01</span>
-        <div class="problem-symbol">↗</div>
-        <h3>Money going out.<br>Customers not coming in.</h3>
-        <p>
-          Running ads without a strategy can leave you with
-          clicks, impressions and very little business.
-        </p>
-        <div class="card-line"></div>
-      </article>
-
-      <article class="problem-card reveal">
-        <span class="card-number">02</span>
-        <div class="problem-symbol">◷</div>
-        <h3>Leads come in.<br>Follow-up falls apart.</h3>
-        <p>
-          A lead that does not hear back quickly may already
-          be talking to your competitor.
-        </p>
-        <div class="card-line"></div>
-      </article>
-
-      <article class="problem-card reveal">
-        <span class="card-number">03</span>
-        <div class="problem-symbol">◇</div>
-        <h3>Agencies launch.<br>Then disappear.</h3>
-        <p>
-          No training, no sales process and no clarity on
-          what happens after a lead comes in.
-        </p>
-        <div class="card-line"></div>
-      </article>
-
-    </div>
-
-    <div class="problem-quote reveal">
-      <span class="quote-mark">“</span>
-      <p>
-        Ads do not grow your business.
-        <strong>A lead management system does.</strong>
-        That is what we build.
-      </p>
-    </div>
-
-  </section>
-
-  <!-- SERVICES -->
-
-  <section class="system section" id="system">
-
-    <div class="section-heading reveal">
-
-      <span class="section-label">THE COMPLETE SYSTEM</span>
-
-      <h2>
-        What gets built
-        <span class="serif">for you.</span>
-      </h2>
-
-      <p>
-        Everything below is included. Designed around your business.
-        Delivered in 7 days.
-      </p>
-
-    </div>
-
-    <div class="services-grid">
-
-      <article class="service-card reveal">
-        <div class="service-top">
-          <span class="service-number">01</span>
-          <span class="service-icon">◎</span>
-        </div>
-        <span class="service-tag">FOUNDATION</span>
-        <h3>Meta ad account setup</h3>
-        <p>
-          Pixel, tracking, targeting and account structure
-          configured correctly from day one. No shortcuts.
-        </p>
-        <div class="service-bottom">
-          <span>STRATEGY & SETUP</span>
-          <span>↗</span>
-        </div>
-      </article>
-
-      <article class="service-card reveal">
-        <div class="service-top">
-          <span class="service-number">02</span>
-          <span class="service-icon">↗</span>
-        </div>
-        <span class="service-tag">EXECUTION</span>
-        <h3>Campaign build & launch</h3>
-        <p>
-          One to two campaigns built specifically for your
-          business, designed to generate inbound leads.
-        </p>
-        <div class="service-bottom">
-          <span>CAMPAIGN LAUNCH</span>
-          <span>↗</span>
-        </div>
-      </article>
-
-      <article class="service-card reveal">
-        <div class="service-top">
-          <span class="service-number">03</span>
-          <span class="service-icon">⌘</span>
-        </div>
-        <span class="service-tag">CONVERSION</span>
-        <h3>Landing page or lead form</h3>
-        <p>
-          Connected, tested and ready to convert.
-          Every lead lands somewhere that works.
-        </p>
-        <div class="service-bottom">
-          <span>LEAD CAPTURE</span>
-          <span>↗</span>
-        </div>
-      </article>
-
-      <article class="service-card reveal">
-        <div class="service-top">
-          <span class="service-number">04</span>
-          <span class="service-icon">▥</span>
-        </div>
-        <span class="service-tag">VISIBILITY</span>
-        <h3>Reporting setup</h3>
-        <p>
-          A simple view of what is working, what it costs
-          and what to do next. You are never in the dark.
-        </p>
-        <div class="service-bottom">
-          <span>TRACKING & REPORTING</span>
-          <span>↗</span>
-        </div>
-      </article>
-
-      <article class="service-card reveal">
-        <div class="service-top">
-          <span class="service-number">05</span>
-          <span class="service-icon">↔</span>
-        </div>
-        <span class="service-tag">HANDOVER</span>
-        <h3>30-minute handover call</h3>
-        <p>
-          A walkthrough of everything built and why,
-          so you understand and own your own ad system.
-        </p>
-        <div class="service-bottom">
-          <span>KNOWLEDGE TRANSFER</span>
-          <span>↗</span>
-        </div>
-      </article>
-
-      <article class="service-card reveal">
-        <div class="service-top">
-          <span class="service-number">06</span>
-          <span class="service-icon">✳</span>
-        </div>
-        <span class="service-tag">AFTER LAUNCH</span>
-        <h3>30-day post-launch support</h3>
-        <p>
-          Up to 30 days of support after handover,
-          with up to 3 campaign adjustments included.
-        </p>
-        <div class="service-bottom">
-          <span>SUPPORT & OPTIMISATION</span>
-          <span>↗</span>
-        </div>
-      </article>
-
-    </div>
-
-    <div class="delivery-strip reveal">
-
-      <div>
-        <span class="section-label">THE PROMISE</span>
-        <h3>Your system. Built and launched in 7 days.</h3>
-      </div>
-
-      <div class="delivery-points">
-        <span><i>✓</i> Setup</span>
-        <span><i>✓</i> Launch</span>
-        <span><i>✓</i> Handover</span>
-        <span><i>✓</i> Support</span>
-      </div>
-
-    </div>
-
-  </section>
-
-  <!-- WHO IT'S FOR -->
-
-  <section class="audience section" id="who">
-
-    <div class="audience-layout">
-
-      <div class="audience-left reveal">
-
-        <span class="section-label">WHO THIS IS BUILT FOR</span>
-
-        <h2>
-          Businesses that
-          <span class="serif">need customers.</span>
+      <div class="intro-content">
+        <h2 class="intro-heading reveal">
+          Ordinary is easy.<br>
+          <span class="muted-text">Extraordinary takes</span><br>
+          <span class="gradient-text">intention.</span>
         </h2>
 
-        <p>
-          If new enquiries, booked jobs and appointments
-          drive your growth, this system is built for you.
-        </p>
+        <div class="intro-side reveal">
+          <p>
+            We believe every business has the potential to become something
+            remarkable. The difference is how you think, how you build,
+            and how boldly you move.
+          </p>
+          <a href="#about" class="circle-link">
+            <span>Discover<br>our mindset</span>
+            <i>↘</i>
+          </a>
+        </div>
+      </div>
+    </section>
 
-        <a href="#contact" class="text-link">
-          Let's discuss your business <span>↗</span>
+    <!-- SERVICES -->
+    <section class="services-section section-padding" id="services">
+      <div class="section-label reveal">
+        <span>02 / WHAT WE DO</span>
+        <span class="label-line"></span>
+      </div>
+
+      <div class="section-heading reveal">
+        <h2>We turn vision<br>into <span class="gradient-text">momentum.</span></h2>
+        <p>Creative thinking meets business ambition.<br>Everything your brand needs to stand out.</p>
+      </div>
+
+      <div class="services-grid">
+
+        <article class="service-card reveal" data-tilt>
+          <div class="service-number">01</div>
+          <div class="service-icon icon-brand">✳</div>
+          <h3>Brand Identity</h3>
+          <p>Building unforgettable brands with purpose, personality and a powerful visual language.</p>
+          <div class="service-tags"><span>Identity</span><span>Strategy</span><span>Positioning</span></div>
+          <a href="#contact" class="service-link">Explore service <span>↗</span></a>
+        </article>
+
+        <article class="service-card reveal" data-tilt>
+          <div class="service-number">02</div>
+          <div class="service-icon icon-web">⌘</div>
+          <h3>Web Experiences</h3>
+          <p>Beautiful, high-performing websites that turn attention into action and visitors into customers.</p>
+          <div class="service-tags"><span>Web design</span><span>Development</span><span>UX</span></div>
+          <a href="#contact" class="service-link">Explore service <span>↗</span></a>
+        </article>
+
+        <article class="service-card reveal" data-tilt>
+          <div class="service-number">03</div>
+          <div class="service-icon icon-marketing">↗</div>
+          <h3>Digital Growth</h3>
+          <p>Data-driven marketing that reaches the right people, builds demand and drives meaningful growth.</p>
+          <div class="service-tags"><span>Marketing</span><span>SEO</span><span>Ads</span></div>
+          <a href="#contact" class="service-link">Explore service <span>↗</span></a>
+        </article>
+
+        <article class="service-card reveal" data-tilt>
+          <div class="service-number">04</div>
+          <div class="service-icon icon-creative">◉</div>
+          <h3>Creative Content</h3>
+          <p>Scroll-stopping visuals, engaging content and creative campaigns that make people remember.</p>
+          <div class="service-tags"><span>Content</span><span>Social</span><span>Creative</span></div>
+          <a href="#contact" class="service-link">Explore service <span>↗</span></a>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- STATISTICS -->
+    <section class="stats-section">
+      <div class="stats-bg"></div>
+      <div class="stats-inner">
+        <div class="stat-item reveal">
+          <span class="stat-number counter" data-target="100">0</span><span class="stat-plus">+</span>
+          <p>Creative possibilities</p>
+        </div>
+        <div class="stat-item reveal">
+          <span class="stat-number counter" data-target="24">0</span><span class="stat-plus">/7</span>
+          <p>Ideas in motion</p>
+        </div>
+        <div class="stat-item reveal">
+          <span class="stat-number counter" data-target="360">0</span><span class="stat-plus">°</span>
+          <p>Thinking differently</p>
+        </div>
+        <div class="stat-item reveal">
+          <span class="stat-number counter" data-target="1">0</span><span class="stat-plus"> vision</span>
+          <p>To make you stand out</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="about-section section-padding" id="about">
+      <div class="section-label reveal">
+        <span>03 / WHO WE ARE</span>
+        <span class="label-line"></span>
+      </div>
+
+      <div class="about-grid">
+        <div class="about-left reveal">
+          <div class="about-art">
+            <div class="about-art-grid"></div>
+            <div class="about-big-symbol">F</div>
+            <div class="about-art-circle"></div>
+            <div class="about-art-orbit"></div>
+            <div class="about-art-star">✳</div>
+            <div class="about-art-text">THINK<br>BEYOND.</div>
+          </div>
+        </div>
+
+        <div class="about-right reveal">
+          <span class="small-accent">A DIFFERENT KIND OF STUDIO</span>
+          <h2>Built on ambition.<br>Driven by <span class="gradient-text">ideas.</span></h2>
+          <p>
+            Fortuna Strive is a creative digital studio for brands that
+            refuse to blend in. We bring together strategy, creativity
+            and technology to make businesses look better, feel different
+            and grow stronger.
+          </p>
+          <p>
+            We don't believe in one-size-fits-all solutions.
+            We believe in bold thinking, thoughtful design
+            and work that actually makes a difference.
+          </p>
+          <a href="#contact" class="primary-button">Let's create something <span>↗</span></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- WORK -->
+    <section class="work-section section-padding" id="work">
+      <div class="section-label reveal">
+        <span>04 / OUR APPROACH</span>
+        <span class="label-line"></span>
+      </div>
+
+      <div class="section-heading reveal">
+        <h2>Ideas don't just<br><span class="gradient-text">happen.</span></h2>
+        <p>Every great outcome begins with a clear vision<br>and a process built to bring it to life.</p>
+      </div>
+
+      <div class="work-grid">
+        <div class="work-card work-card-one reveal">
+          <div class="work-image">
+            <div class="work-abstract abstract-one">
+              <div class="abstract-shape shape-one"></div>
+              <div class="abstract-shape shape-two"></div>
+              <div class="abstract-shape shape-three"></div>
+              <span class="abstract-title">CREATE<br>WITHOUT<br>LIMITS.</span>
+            </div>
+          </div>
+          <div class="work-info">
+            <div><span class="work-category">01 — THINK</span><h3>Strategy & Vision</h3></div>
+            <span class="work-arrow">↗</span>
+          </div>
+        </div>
+
+        <div class="work-card work-card-two reveal">
+          <div class="work-image">
+            <div class="work-abstract abstract-two">
+              <div class="abstract-grid"></div>
+              <div class="abstract-circle"></div>
+              <div class="abstract-square"></div>
+              <span class="abstract-title">MAKE<br>IT MATTER.</span>
+            </div>
+          </div>
+          <div class="work-info">
+            <div><span class="work-category">02 — CREATE</span><h3>Design & Experience</h3></div>
+            <span class="work-arrow">↗</span>
+          </div>
+        </div>
+
+        <div class="work-card work-card-three reveal">
+          <div class="work-image">
+            <div class="work-abstract abstract-three">
+              <div class="chart-lines"></div>
+              <div class="chart-bars"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+              <span class="abstract-title">GROW<br>FORWARD.</span>
+              <span class="chart-arrow">↗</span>
+            </div>
+          </div>
+          <div class="work-info">
+            <div><span class="work-category">03 — GROW</span><h3>Impact & Results</h3></div>
+            <span class="work-arrow">↗</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROCESS -->
+    <section class="process-section section-padding">
+      <div class="section-label reveal">
+        <span>05 / HOW WE WORK</span>
+        <span class="label-line"></span>
+      </div>
+
+      <h2 class="process-title reveal">Simple process.<br><span class="gradient-text">Powerful outcomes.</span></h2>
+
+      <div class="process-list">
+        <div class="process-row reveal">
+          <span class="process-num">01</span>
+          <h3>Discover</h3>
+          <p>Understanding your business, goals, challenges and opportunities.</p>
+          <span class="process-icon">↗</span>
+        </div>
+        <div class="process-row reveal">
+          <span class="process-num">02</span>
+          <h3>Define</h3>
+          <p>Building a clear direction, strategy and creative foundation.</p>
+          <span class="process-icon">↗</span>
+        </div>
+        <div class="process-row reveal">
+          <span class="process-num">03</span>
+          <h3>Create</h3>
+          <p>Bringing ideas to life with thoughtful design and technology.</p>
+          <span class="process-icon">↗</span>
+        </div>
+        <div class="process-row reveal">
+          <span class="process-num">04</span>
+          <h3>Elevate</h3>
+          <p>Launch, measure, learn and continuously move forward.</p>
+          <span class="process-icon">↗</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta-section" id="contact">
+      <div class="cta-orb"></div>
+      <div class="cta-content reveal">
+        <span class="cta-eyebrow"><span class="status-dot"></span> YOUR NEXT CHAPTER STARTS HERE</span>
+        <h2>Ready to make<br>some <span class="gradient-text">noise?</span></h2>
+        <p>Let's create something people can't ignore.</p>
+        <a href="mailto:hello@fortunastrive.com" class="cta-button">
+          Start a conversation <span>↗</span>
         </a>
-
       </div>
+      <div class="cta-decoration">F<span>.</span>S</div>
+    </section>
 
-      <div class="audience-right">
-
-        <div class="audience-item reveal">
-          <span>01</span>
-          <div>
-            <h3>Home service businesses</h3>
-            <p>Plumbers, roofers, HVAC, contractors, cleaning & flooring.</p>
-          </div>
-          <span class="audience-arrow">↗</span>
-        </div>
-
-        <div class="audience-item reveal">
-          <span>02</span>
-          <div>
-            <h3>Coaches & service providers</h3>
-            <p>Business coaches, consultants, wellness & professionals.</p>
-          </div>
-          <span class="audience-arrow">↗</span>
-        </div>
-
-        <div class="audience-item reveal">
-          <span>03</span>
-          <div>
-            <h3>Local businesses</h3>
-            <p>Real estate, med spas, auto services & appointments.</p>
-          </div>
-          <span class="audience-arrow">↗</span>
-        </div>
-
-      </div>
-
-    </div>
-
-  </section>
-
-  <!-- RESULTS -->
-
-  <section class="results section" id="results">
-
-    <div class="section-heading reveal">
-
-      <span class="section-label">REAL RESULTS</span>
-
-      <h2>
-        Built for results.
-        <span class="serif">Not just appearances.</span>
-      </h2>
-
-      <p>
-        The goal is not vanity metrics.
-        The goal is real enquiries and real opportunities.
-      </p>
-
-    </div>
-
-    <div class="results-grid">
-
-      <article class="result-card result-large reveal">
-
-        <div class="result-top">
-          <span class="result-industry">HOME SERVICES</span>
-          <span class="result-symbol">↗</span>
-        </div>
-
-        <div class="result-content">
-          <span class="result-caption">CASE STUDY</span>
-
-          <h3>
-            From unpredictable referrals
-            to <span>2–3 booked jobs every week.</span>
-          </h3>
-
-          <p>
-            An epoxy flooring business began generating
-            consistent booked jobs through a structured
-            lead generation campaign.
-          </p>
-        </div>
-
-        <div class="result-bottom">
-          <span>EPOXY FLOORING BUSINESS</span>
-          <span>FIRST MONTH</span>
-        </div>
-
-      </article>
-
-      <article class="result-card reveal">
-
-        <div class="result-top">
-          <span class="result-industry">FLOORING</span>
-          <span class="result-symbol">↗</span>
-        </div>
-
-        <div class="result-content">
-          <span class="result-caption">CASE STUDY</span>
-
-          <h3>
-            Consistent
-            <span>inbound enquiries.</span>
-          </h3>
-
-          <p>
-            A flooring company began receiving consistent
-            inbound jobs from Facebook within weeks
-            of launching its lead system.
-          </p>
-        </div>
-
-        <div class="result-bottom">
-          <span>FLOORING COMPANY</span>
-          <span>FACEBOOK ADS</span>
-        </div>
-
-      </article>
-
-    </div>
-
-    <p class="results-disclaimer reveal">
-      Results vary based on business, location, offer, advertising budget and follow-up.
-    </p>
-
-  </section>
-
-  <!-- ABOUT FOURTUNA STRIVE -->
-
-  <section class="about section" id="about">
-
-    <div class="about-visual reveal">
-
-      <div class="about-art">
-
-        <div class="orbit orbit-one"></div>
-        <div class="orbit orbit-two"></div>
-        <div class="orbit orbit-three"></div>
-
-        <div class="about-letter">FS<span>.</span></div>
-
-        <div class="about-art-caption">
-          STRATEGY<br>
-          MEETS EXECUTION
-        </div>
-
-      </div>
-
-      <div class="about-image-footer">
-        <span>STRATEGIC</span>
-        <span>·</span>
-        <span>FOCUSED</span>
-        <span>·</span>
-        <span>BUILT TO GROW</span>
-      </div>
-
-    </div>
-
-    <div class="about-content reveal">
-
-      <span class="section-label">ABOUT FOURTUNA STRIVE</span>
-
-      <h2>
-        Marketing should
-        <span class="serif">make sense.</span>
-      </h2>
-
-      <p>
-        Fourtuna Strive was built around one simple idea:
-        businesses deserve marketing systems that are
-        transparent, strategic and designed to generate
-        real opportunities.
-      </p>
-
-      <p>
-        Too many business owners spend money on ads
-        without understanding where their leads come from,
-        what is working or what happens next.
-      </p>
-
-      <p>
-        We focus on building structured lead generation
-        systems that businesses can understand, own
-        and grow with.
-      </p>
-
-      <div class="about-signature">
-        <span class="signature">Fourtuna Strive</span>
-        <span>LEAD GENERATION · GROWTH SYSTEMS</span>
-      </div>
-
-    </div>
-
-  </section>
-
-  <!-- CTA -->
-
-  <section class="cta section" id="contact">
-
-    <div class="cta-background">
-      <div class="cta-glow"></div>
-      <div class="cta-grid"></div>
-    </div>
-
-    <div class="cta-content reveal">
-
-      <span class="section-label">YOUR NEXT MOVE</span>
-
-      <h2>
-        Ready to stop guessing
-        <span class="serif">and start getting leads?</span>
-      </h2>
-
-      <p>
-        Book a free 15-minute call. We'll look at your business,
-        your situation and map out what your ads system could look like.
-      </p>
-
-      <a href="https://api.leadconnectorhq.com/" target="_blank" class="primary-button">
-        Book your free strategy call
-        <span class="button-arrow">↗</span>
-      </a>
-
-      <div class="cta-note">
-        <span>✓</span>
-        No pitch. No pressure. Just clarity.
-      </div>
-
-    </div>
-
-    <div class="cta-bottom">
-      <span>FOURTUNA STRIVE · GROWTH SYSTEMS</span>
-    </div>
-
-  </section>
+  </main>
 
   <!-- FOOTER -->
-
   <footer class="footer">
-
     <div class="footer-top">
-
       <a href="#home" class="logo">
-        <span class="logo-icon">FS</span>
-        <span class="logo-text">FOURTUNA STRIVE</span>
+        <span class="logo-symbol">F</span>
+        <span class="logo-text">FORTUNA <span>STRIVE</span></span>
       </a>
-
-      <p>
-        Building better marketing systems<br>
-        for ambitious businesses.
-      </p>
-
-      <a href="#home" class="back-top">
-        Back to top ↑
-      </a>
-
+      <p>Ideas into impact.<br>Built for what's next.</p>
+      <a href="#home" class="back-top">BACK TO TOP ↑</a>
     </div>
 
     <div class="footer-bottom">
-
-      <span>© 2026 Fourtuna Strive. All rights reserved.</span>
-
-      <div class="footer-links">
-        <a href="#">Privacy policy</a>
-        <a href="#">Terms & conditions</a>
-      </div>
-
-      <span class="footer-made">BUILT WITH INTENTION.</span>
-
+      <span>© 2026 FORTUNA STRIVE. ALL RIGHTS RESERVED.</span>
+      <span>DESIGNED WITH INTENTION.</span>
     </div>
-
   </footer>
 
   <script src="script.js"></script>
-
 </body>
 </html>
